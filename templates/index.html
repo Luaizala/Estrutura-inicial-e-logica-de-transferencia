@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Pagamentos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Flask_logo.svg/1200px-Flask_logo.svg.png">
+</head>
+<body class="bg-light">
+    <div class="container mt-5">
+        <div class="p-5 text-center bg-white rounded shadow-sm">
+            <h1 class="display-4">💳 Sistema de Pagamentos Simples</h1>
+            <p class="lead">Gerencie usuários, depósitos e transações.</p>
+            <hr class="my-4">
+            <p>Escolha uma das ações abaixo:</p>
+            
+            <div class="row justify-content-center g-3">
+                <div class="col-md-6 col-lg-3">
+                    <a href="/cadastro" class="btn btn-primary btn-lg w-100">
+                        <i class="fas fa-user-plus"></i> Cadastro
+                    </a>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <a href="/deposito" class="btn btn-warning btn-lg w-100 text-dark">
+                        <i class="fas fa-money-bill-wave"></i> Depositar
+                    </a>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <a href="/transferencia" class="btn btn-success btn-lg w-100">
+                        <i class="fas fa-exchange-alt"></i> Transferir
+                    </a>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <a href="/lista" class="btn btn-info btn-lg w-100 text-white">
+                        <i class="fas fa-list"></i> Ver Usuários
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+</html>
